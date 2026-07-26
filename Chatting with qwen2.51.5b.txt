@@ -1,0 +1,63 @@
+Chatting with qwen2.5:1.5b
+Type 'exit' or 'quit' to end.
+
+You: Hey there
+
+Assistant: Hello! How can I assist you today?
+
+You: Can you help me draft an email to my manager requesting for work from home for next week, start date 27/07 to 31/07 due to personal emergency
+
+Assistant: Subject: Request for Work From Home from July 27th to 31st Due to Personal Emergency
+
+Dear [Manager's Name],
+
+I hope this email finds you well. I am writing to request your understanding and consideration regarding a personal matter that requires my time during the upcoming work week.
+
+Starting on Monday, July 27th through Friday, July 31st (2023), I will be unable to attend in-person due to urgent circumstances outside of work responsibilities. This means I will need to take this opportunity for me to focus solely on personal matters and ensure that all my obligations are met.
+
+Please find attached a calendar outlining the specific dates and times during which you can expect a significant portion of tasks and activities. If there is any overlap where these dates fall, please let me know so we can discuss alternative arrangements or adjustments in your schedule as necessary.
+
+I am looking forward to collaborating closely with my team next week and assure that I will remain fully engaged both personally and professionally during this period.
+
+Thank you for your understanding and support. Please don't hesitate to contact me if you have any questions regarding the request for work from home or need further information.
+
+Best regards,  
+[Your Name]
+
+You: Can you concise the email     
+
+Assistant: Subject: Request for Work From Home, July 27-31
+
+Dear [Manager's Name],
+
+I'm asking if I can be out of the office from July 27 to 31 due to a personal emergency. Could we arrange it so that some tasks aren't affected by these dates? Thank you.
+
+Best regards,  
+[Your Name]
+
+You: Hey this is a work from home request and not a leave request, please fine tune the response accordingly
+
+Assistant: Subject: Request for Work From Home
+
+Dear [Manager's Name],
+
+I hope this message finds you well. I am writing to request some time off during next week due to personal matters that cannot be postponed.
+
+Starting on Monday, July 27th through Friday, July 31st (2023), I will need to take my work home to focus on these responsibilities personally. This means there may be overlap with specific dates where you might not receive full attention from me during those times.
+
+Please let me know if any of the following tasks require alternative arrangements:
+
+- Specific deadlines
+- Any meetings or events that must be covered in person
+
+Thank you for your understanding and support as I manage these personal obligations. Please feel free to reach out with any questions regarding this request or how I can best work through my schedule.
+
+Best regards,  
+[Your Name]
+
+You: thank you
+
+Assistant: You're welcome! If you have any more requests or need further assistance, don't hesitate to ask. Good luck with your personal matter and hope for a quick resolution!
+
+You: exit
+Goodbye!
